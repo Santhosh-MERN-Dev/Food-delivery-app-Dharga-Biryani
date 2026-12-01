@@ -99,6 +99,7 @@ const Footer = () => {
         <div className="container">
           <div className="footer-bottom-content">
             <p>&copy; {currentYear} <span className="brand-name">Dharga Biryani</span>. All rights reserved.</p>
+            <p>Website Designed & Developed with ❤️ by Santhosh</p>
             <div className="footer-links-bottom">
               <a href="#privacy">Privacy Policy</a>
               <span className="divider">|</span>
